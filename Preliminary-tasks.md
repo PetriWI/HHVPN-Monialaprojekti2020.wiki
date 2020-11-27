@@ -14,4 +14,13 @@ At first we where planning of using Ubuntu or Centos as our operating system as 
 Aftere these questions where answered only preliminary tasks we had to do was  to install our two windows servers (one for AD and one for SoftEther) to our reserved computers and to basic configuration to servers of we go.
 We configured our static IP:s and activated our server. We did not look much to security settings as we are to do it later and this test version is only accessible by computers in a safe internal lab network of Haaga-Helia. 
 
+Windows activation in CMD how we did it.
+slmgr /ipk product key
+install a rpoduct key so ksm will know how to handle it
+slmgr /sksm key management server ip
+We activated our windows serves from Haaga-Helias own key managenent server as they provided us Windows server ISO
+slmgr /ato 
+And finally activate the windows.
+
+
 
