@@ -1,6 +1,6 @@
-Web server software (IIS – Internet Information Services) by Microsoft for use with the Windows NT family. It is made for Windows OS platform. We created IIS (version 10) at our own Microsoft Windows Server 2016 to get graphical look on our VPN –connections.  
+**Web server software (IIS – Internet Information Services) by Microsoft for use with the Windows NT family. It is made for Windows OS platform. We created IIS (version 10) at our own Microsoft Windows Server 2016 to get graphical look on our VPN –connections.  **
 
-# Steps to install and configure IIS:
+ ## Steps to install and configure IIS:
 
 * On our Server Manager dashboard, click manage --> add roles and features. 
 
