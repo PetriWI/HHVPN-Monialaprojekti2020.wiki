@@ -2,7 +2,7 @@ Connection testing
 
 At first, we started testing our connection from the same local area network with our same local area network with test users created in Soft Ether. We created user testi (which has been deactivated) and connected whit that user to our VPN gateway.  This was pretty straight forward test. 
 
- 
+ ![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/First%20Connection%20test%20(LAN).png)
 
 Our second test was connecting to our server with user that authenticates using Windows AD. Prerequisites for this was our computer was added to our windows domain we built for testing purposes. Secondly, we modified the Soft Ether default to allow all our AD users to connect to our VPN server.  
 
