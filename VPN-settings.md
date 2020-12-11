@@ -7,7 +7,7 @@ As for our Virtual Hub settings most of them are defaults as by default Radius a
 
  
 
-What we allowed (for now) was DHCP and TCP connection to our Test web page on our second Windows server. Other things that we changed from the default was to add our users, user groups and limit the maximum overall connections to our virtual hub.  And lastly, we also added a greeting massage which user will see after connecting o our Virtual hub. 
+What we allowed (for now) was DHCP and TCP connection to our Test web page on our second Windows server. Other things that we changed from the default was to add our users, user groups and limit the maximum overall connections to our virtual hub.  And lastly, we also added a greeting massage which user will see after connecting to our Virtual hub. 
 ![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/VPN%20settings%202.JPG)
  
 
