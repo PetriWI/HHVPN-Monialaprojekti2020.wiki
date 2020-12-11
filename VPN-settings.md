@@ -3,6 +3,7 @@ For most part the settings of our VPN  Server where fine.  As a default Soft Eth
  
 
 As for our Virtual Hub settings most of them are defaults as by default Radius authentication, Virtual Nat/DHCP were disabled. What changes we made to our virtual hub was to add a few policies to our ACL Restricting the connectivity in case this actually comes open to internet. 
+
 ![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/VPN%20settings%201.JPG) 
 
  
@@ -22,6 +23,8 @@ In the user creation we put name of our user to username and choose NT authentic
  ![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/VPN%20settings%204.JPG)
 
 For user groups we Decided to apply security policies restricting the type of connection one can make to our server.  As our VPN server is supposed to work in ipv4 we disallowed ipv6 connections.  We also added some additional security policies disallowing some broadcast messages mac address, ipv4 duplication. The full list can be seen on the screen caps. 
+
 ![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/VPN%20settings%204.JPG)
  
 
+ ![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/VPN%20settings%205.JPG)
