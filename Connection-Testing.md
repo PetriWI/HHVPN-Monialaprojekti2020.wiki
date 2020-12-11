@@ -10,7 +10,7 @@ Our second test was connecting to our server with user that authenticates using 
 
 After that we tried the connection of AD user and as expected it went trough. 
 
- 
+![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/Firts%20Connection%20test%202%20(LAN).png)
 
 AS testing connection from the same network does not really tell if we it really works, we decided to make web page as a service we could try to (covered in IIS installation) connect to from a different network.  We dropped a windows 10 computer to our schools' own cloud and installed VPN client manager to it. As we could connect from our schools' cloud to our web server, we decided to block all traffic form that specific subnet so that we knew that the connection went through our VPN server. 
 
