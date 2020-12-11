@@ -5,7 +5,7 @@ At first, we started testing our connection from the same local area network wit
  ![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/First%20Connection%20test%20(LAN).png)
 
 Our second test was connecting to our server with user that authenticates using Windows AD. Prerequisites for this was our computer was added to our windows domain we built for testing purposes. Secondly, we modified the Soft Ether default to allow all our AD users to connect to our VPN server.  
-
+![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/Users%20VPN.JPG)
  
 
 After that we tried the connection of AD user and as expected it went trough. 
