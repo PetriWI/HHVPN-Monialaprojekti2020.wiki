@@ -16,9 +16,10 @@ AS testing connection from the same network does not really tell if we it really
 
  
 
-As using * globing to allow connection we deleted the rule allowing every user in our AD to connect to our VPN server and created specific users in Soft Ether Server manager to allow them to connect to our VPN server. After we had done that, we tested connection without and whit connection to our VPN server which showed that we had and properly functioning connection.  
+As using * globing to allow connection we deleted the rule allowing every user in our AD to connect to our VPN server and created specific users in Soft Ether Server manager to allow them to connect to our VPN server. After we had done that, we tested connection without and with connection to our VPN server which showed that we had and properly functioning connection.  
 
- 
+ ![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/VPN%20Connection%20test%202.png)
+![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/VPN%20Connection%20test%201.png)
 
  
 
