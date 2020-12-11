@@ -3,7 +3,7 @@ Go to the download page
 https://www.softether-download.com/en.aspx?product=softether 
 
 
-Then choose right options (image above).  
+Then choose right options.  
 
 After downloading the installer file, start it by double-clicking it. 
 
