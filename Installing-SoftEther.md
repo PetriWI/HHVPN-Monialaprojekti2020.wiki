@@ -17,5 +17,6 @@ Select the installation directory.
 
 Accept the end user license.
 
+![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/Install4.png)
 
 Click the Finish button. 
