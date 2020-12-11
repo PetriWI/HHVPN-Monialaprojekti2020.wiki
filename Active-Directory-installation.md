@@ -8,3 +8,5 @@ Import-Module ADDSDeployment
 Import-Module DnsServer 
  
 Install-ADDSForest -DomainName $DomainName -InstallDns -DomainMode Win2016R2 -ForestMode Win2016R2 -DatabasePath $AD_Database_Path\Windows\NTDS -SysvolPath $AD_Database_Path\Windows\SYSVOL -LogPath $AD_Database_Path\Windows\Logs -Force 
+
+Next step was to create test users for the VPN server using the active directory authentication. 
