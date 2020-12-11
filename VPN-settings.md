@@ -15,6 +15,7 @@ What we allowed (for now) was DHCP and TCP connection to our Test web page on ou
  
 
 As for our users we wanted them to authenticate using same credentials that we had put in in our Active Directory. To make this happened we can use globing to let everyone in our AD to connect to our VPN, but this is not best practise as people who we do not want to be able to connect to our server can connect to it. So, did away with the default globing configuration and created some users to our server. 
+
 ![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/VPN%20settings%203.JPG)
  
 
