@@ -7,10 +7,10 @@ Then choose right options.
 ![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/Install1.png)
 
 After downloading the installer file, start it by double-clicking it. 
-https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/Install2.png
+![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/Install2.png)
 
 Select the installation directory. 
-https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/Install3.png
+![](https://github.com/PetriWI/HHVPN-Monialaprojekti2020/blob/main/Install3.png)
 
 Accept the end user license.
 
